@@ -1,0 +1,22 @@
+# Build output
+Debug/
+Release/
+build/
+out/
+
+# STM32CubeIDE / Eclipse workspace noise
+.metadata/
+.settings/
+*.launch
+
+# Object files
+*.o
+*.a
+*.elf
+*.map
+*.list
+*.d
+*.su
+
+# OS junk
+.DS_Store
